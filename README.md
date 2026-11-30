@@ -33,8 +33,8 @@ Estudante de **Desenvolvimento de Sistemas** na ETEC de Hortolândia, focado em 
 
 ---
 
-# Como me encontrar
+# Meus Contatos
 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonny-erick-60a108427/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jesouza2992-lab)
