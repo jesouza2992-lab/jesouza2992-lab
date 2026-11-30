@@ -25,8 +25,8 @@ Estudante de **Desenvolvimento de Sistemas** na ETEC de Hortolândia, focado em 
   <a href="https://github.com/jesouza2992-lab">
     <img width="54%" src="https://github-stats-extended.vercel.app/api?username=jesouza2992-lab&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented&theme=dark" alt="Estatísticas do GitHub de Jonny Erick" />
   </a>
-  <a href="https://github.com/anuraghazra/type-trident">
-    <img width="42%" src="https://github-stats-extended.vercel.app/api/pin/?username=anuraghazra&repo=type-trident&theme=dark" alt="Projeto em Destaque" />
+  <a href="https://github.com/jesouza2992-lab/jesouza2992-lab">
+    <img width="42%" src="https://github-stats-extended.vercel.app/api/pin/?username=jesouza2992-lab&repo=type-trident&theme=dark" alt="Projeto em Destaque" />
   </a>
 </div>
 
