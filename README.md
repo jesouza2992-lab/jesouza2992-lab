@@ -1,6 +1,6 @@
-# Olá, eu sou o Jonny Erick! 👋
+# Olá, eu sou o Jonny Erick
 
-Estudante de **Desenvolvimento de Sistemas** na ETEC de Hortolândia, focado em construir aplicações modernas e trilhar caminho como futuro profissional em **Segurança Digital**.
+Estudante de **Desenvolvimento de Sistemas** na ETEC de Hortolândia, focado em trilhar um caminho como futuro profissional em **Segurança Digital**.
 
 - 🔭 **Atualmente:** Cursando Desenvolvimento de Sistemas (ETEC Hortolândia)
 - 📖 **Estudando:** Segurança Cibernética, React Native, TypeScript e SQL
@@ -9,9 +9,8 @@ Estudante de **Desenvolvimento de Sistemas** na ETEC de Hortolândia, focado em 
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+# Tecnologias e Ferramentas
 
-Aqui estão algumas das tecnologias que venho estudando e aplicando nos meus projetos:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -20,7 +19,7 @@ Aqui estão algumas das tecnologias que venho estudando e aplicando nos meus pro
 
 ---
 
-### 📊 Estatísticas e Projeto em Destaque
+# Estatísticas e Projeto em Destaque
 
 <div align="center">
   <a href="https://github.com/jesouza2992-lab">
@@ -31,12 +30,11 @@ Aqui estão algumas das tecnologias que venho estudando e aplicando nos meus pro
   </a>
 </div>
 
-<!-- DICA: Quando tiver um projeto próprio no seu GitHub, troque "anuraghazra" pelo seu usuário (jesouza2992-lab) e "type-trident" pelo nome do seu repositório! -->
 
 ---
 
-### 📫 Como me encontrar
+# Como me encontrar
 
-<!-- Substitua os links abaixo pelos seus contatos reais ou apague esta seção se preferir não colocar agora -->
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jesouza2992-lab)
